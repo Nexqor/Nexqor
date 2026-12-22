@@ -56,7 +56,7 @@ $ cat focus.txt
 | Project | What it is |
 |---|---|
 | [`awesome-ai-security`](https://github.com/Nexqor/awesome-ai-security) | Frameworks, red team tools, guardrails, papers + sourced 2026 AI incident timeline |
-| [`ai-attack-playbook`](https://github.com/Nexqor/ai-attack-playbook) | 9 attacks on AI: how they work, real examples, detection, defense |
+| [`ai-attack-playbook`](https://github.com/Nexqor/ai-attack-playbook) | 11 attacks on AI, incl. autonomous attack frameworks and agent workstation takeover |
 | [`nexqor-tools`](https://github.com/Nexqor/nexqor-tools) | Prompt injection scanner for RAG, agents and web content |
 | [`mcp-audit`](https://github.com/Nexqor/mcp-audit) | Static security audit for MCP configs: secrets, unpinned servers, auto-approve, tool poisoning |
 | [`ai-detection-rules`](https://github.com/Nexqor/ai-detection-rules) | Sigma rules for LLMjacking, agent credential theft, exfiltration, MCP tampering |
