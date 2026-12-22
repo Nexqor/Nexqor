@@ -53,15 +53,17 @@ $ cat focus.txt
 
 ## Projects
 
+All tools ship with tests that run on every change: ![mcp-audit](https://github.com/Nexqor/mcp-audit/actions/workflows/tests.yml/badge.svg) ![rag-canary](https://github.com/Nexqor/rag-canary/actions/workflows/tests.yml/badge.svg) ![nexqor-tools](https://github.com/Nexqor/nexqor-tools/actions/workflows/tests.yml/badge.svg) ![sigma](https://github.com/Nexqor/ai-detection-rules/actions/workflows/sigma.yml/badge.svg)
+
 | Project | What it is |
 |---|---|
 | [`awesome-ai-security`](https://github.com/Nexqor/awesome-ai-security) | Frameworks, red team tools, guardrails, papers + sourced 2026 AI incident timeline |
 | [`ai-attack-playbook`](https://github.com/Nexqor/ai-attack-playbook) | 11 attacks on AI, incl. autonomous attack frameworks and agent workstation takeover |
 | [`nexqor-tools`](https://github.com/Nexqor/nexqor-tools) | Prompt injection scanner for RAG, agents and web content |
 | [`mcp-audit`](https://github.com/Nexqor/mcp-audit) | Static security audit for MCP configs: secrets, unpinned servers, auto-approve, tool poisoning |
-| [`ai-detection-rules`](https://github.com/Nexqor/ai-detection-rules) | Sigma rules for LLMjacking, agent credential theft, exfiltration, MCP tampering |
+| [`ai-detection-rules`](https://github.com/Nexqor/ai-detection-rules) | 9 Sigma rules for LLMjacking, agent credential theft, approval-bypass launches, exfiltration, MCP tampering |
 | [`rag-canary`](https://github.com/Nexqor/rag-canary) | Canary tokens that pinpoint which RAG document leaked |
-| [nexqor.github.io](https://nexqor.github.io) | AI security news, playbook, free scanner, glossary |
+| [nexqor.github.io](https://nexqor.github.io) | 69 sourced AI-security incidents, weekly digest, 3D threat map, free scanner, agent security checklist |
 
 ⭐ Star the repos to follow new attacks and tools.
 
